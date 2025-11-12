@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:hsl(0, 0%, 8%);
+    font-family: "Inter";
+}
+.container{
+    width: 320px;
+    background-color:  hsl(0, 0%, 12%) ;
+    text-align: center;
+    padding: 40px 40px 15px 40px;
+    border-radius: 10px ;
+}
+img{
+    width: 90px;
+    border-radius: 50%;
+    margin: 0 0 20px 0;
+}
+p{
+    font-size: 14px;
+    color: white;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+h2{
+    color: white;
+    height: 40px;
+    font-weight: 600;
+}
+.location{
+    color: hsl(75, 94%, 57%);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+.buttons{
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+button{
+    margin: 0 0 15px 0;
+    height: 40px;
+    border-radius: 5px;
+    border: 0;
+    background-color:  hsl(0, 0%, 20%);
+    font-family: "Inter";
+    color: white;
+    font-weight: 700;
+}
+button:hover{
+    background-color: hsl(75, 94%, 57%);
+    cursor: pointer;
+    color: hsl(0, 0%, 8%) ;
+}
+@media (max-width: 375px){
+    .container{
+        margin: 20px;
+    }
+}
